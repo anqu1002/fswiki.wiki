@@ -1,4 +1,4 @@
-<p>FreeSurfer 6.0 is availabel on its <a href="https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall">download and install</a> webpage.</p>
+<p>FreeSurfer 6.0 is available on its <a href="https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall">download and install</a> webpage.</p>
 
 <p>In order to run FreeSurfer, there are some system requirements:</p>
 <ul>
