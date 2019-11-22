@@ -11,13 +11,13 @@
 &nbsp;
 <h4>Contents</h4>
 <ul>
-<li>[X Window Configuration](X-Window-Configuration#X Window Configuration)</li>
-<li><a href="">Download and Install</a></li>
-<li><a href="">MRI</a></li>
+<li><a href="https://github.com/anqu1002/fswiki/wiki/X-Window-Configuration">X Window Configuration</a></li>
+<li><a href="https://github.com/anqu1002/fswiki/wiki/Download-and-Install">Download and Install</a></li>
+<li><a href="https://github.com/anqu1002/fswiki/wiki/MRI">MRI</a></li>
 <ul>
-<li><a href="">Flatenning</a></li>
-<li><a href="">Cortical Parcellation</a></li>
+<li><a href="https://github.com/anqu1002/fswiki/wiki/Flattening">Flatenning</a></li>
+<li><a href="https://github.com/anqu1002/fswiki/wiki/Cortical-Parcellation">Cortical Parcellation</a></li>
 </ul>
-<li><a href="">fMRI</a></li>
+<li><a href="https://github.com/anqu1002/fswiki/wiki/fMRI-Series">fMRI</a></li>
 </ul>
 </div>
