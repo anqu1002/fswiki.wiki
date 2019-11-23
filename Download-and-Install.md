@@ -41,24 +41,36 @@ export FREESURFER_HOME=/path/to/software/freesurfer
 source $FREESURFER_HOME/SetUpFreeSurfer.sh
 </code>
 <p>If done correctly, you should see output similar to this:</p>
+<p>
 <code>
 Setting up environment for FreeSurfer/FS-FAST (and FSL)
 </code>
+</p>
+<p>
 <code>
 FREESURFER_HOME /usr/local/freesurfer
 </code>
+</p>
+<p>
 <code>
 FSFAST_HOME     /usr/local/freesurfer/fsfast
 </code>
+</p>
+<p>
 <code>
 FSF_OUTPUT_FORMAT nii
 </code>
+</p>
+<p>
 <code>
 SUBJECTS_DIR    /usr/local/freesurfer/subjects
 </code>
+</p>
+<p>
 <code>
 MNI_DIR         /usr/local/freesurfer/mni
 </code>
+</p>
 </ul>
 
 
