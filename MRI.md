@@ -66,7 +66,8 @@ sudo chmod -R a+w $SUNJECTS_DIR
 <li>labels: labels and annotation files for surface parcellation</li>
 <li>stats: statistic files</li>
 <li>scripts: log files and records of all the processing command.</li>
-<li>temp/touch/trash: I never used</li>
+<li>tmp: modification files</li>
+<li>touch/trash: I never used</li>
 </ul>
 
 I also listed some output files that I used often in my work:
