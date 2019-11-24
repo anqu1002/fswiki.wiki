@@ -1,6 +1,7 @@
 
 <p>Here I run the freesurfer in a remote server and display it on a local machine. If you install the freesurfer on your computer instead of a remote server, skip this page.</p>
 
+&nbsp;
 <h4>Remote X Connection</h4>
 <p>Open a terminal on your local computer and use the following command to check if your computer disabled the remote X connection:</p>
 <code>
@@ -14,7 +15,7 @@ grep -r “nolisten tcp” /etc/
 <p> Finally, restart the system and recheck the remote X connection in your local computer with the command mentioned above.</p>
 
 
-
+&nbsp;
 <h4>Safety Certificate</h4>
 <p>After successfully configuring the remote X connection, you can set the safety cetificate on your local computer.</p> 
 <p>Open a terminal on your local computer. Authorize the remote server to access to your computer by using the following command:</p>
@@ -32,6 +33,8 @@ export DISPLAY=:0.0
 
 
 
+
+&nbsp;
 <h4>X11Forwarding</h4>
 <p>X11 forwarding is a mechanism that allows a user to start up remote applications but forward the application display to your local machine.</p>
 <p>Open a terminal on the remote server. Check if the X11Forwarding is enabled by using the following command:</p>
