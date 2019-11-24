@@ -14,7 +14,7 @@
 
 
 
-
+&nbsp;
 <h4>Installation and Configuration</h4>
 <p>Open a terminal on your computer. Install the software by uncompressing the contents of the .tar.gz file somewhere you want:</p>
 <code>
@@ -83,6 +83,8 @@ MNI_DIR         /usr/local/freesurfer/mni
 
 
 
+
+&nbsp;
 <h4>Location of your subject data</h4>
 <p>FreeSurfer requires an environment variable called SUBJECTS_DIR.
 This is the directory where your subject data and its coorresponding outputs computed from FreeSurfer are stored. By default, the subject data will be store in <samp>$FREESURFER_HOME/subjects</samp> directory. In order to avoid confusion when you are dealing with more than one input data, set your own <kbd>SUBJECTS_DIR</kbd> directory everytime when you deal with a new input data.</p>
