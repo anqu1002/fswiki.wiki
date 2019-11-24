@@ -97,7 +97,7 @@ I also listed some output files that I used often in my work:
 <p>There are two types of failure modes, hard failure and soft failure. Hard failure is the situation that <samp>recon-all</samp> are not able to finish the whole processing procedure and exit permaturely. Soft failure means that <samp>recon-all</samp> are able to finish the reconstruction procedure while the results are not satisfying and need manually modification.</p>
 
 <h4>Hard Failure</h4>
-There are 
+<h4>Soft Failure</h4>
 
 
 &nbsp;
