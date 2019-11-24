@@ -1,7 +1,7 @@
 <p>We make some relaxation cuts on the inflated cortical surface before performing the flattening in order to avoid unnecessary distortion in the flat map.</p>
 
 
-
+&nbsp;
 <h4>Relaxation Cut</h4>
 
 <p>Firstly, load the surface you want to flat in the tksurfer:</p>
@@ -25,7 +25,7 @@ or an annotation file through the <kbd>File->Label->Load Label</kbd> menu on it 
 </p>
 
 
-
+&nbsp;
 <h4>Flat the surface</h4>
 <p>Navigate to the folder with the surface you want to flat. Then run <a href="http://freesurfer.net/fswiki/mris_flatten">mris_flatten</a>: </p>
 <code>
@@ -34,6 +34,6 @@ mris_flatten [options] &#60;input patch> &#60;output patch>
 <p>Usually the output patch is named with: <stmp>?h.patch.flat</stmp>.</p>
 
 
-
+&nbsp;
 <h4>Visualization</h4>
 <p>To check the result, you can firstly load your surface in the tksurfer, which is metioned above. Then load the flat map through the <kbd>File->Patch->Load Patch</kbd>. You can also overlay the curvature file and the annotation file on it for better visualization.</p>
