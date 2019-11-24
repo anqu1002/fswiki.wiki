@@ -2,7 +2,13 @@
 <p>In order to be able to generate outputs with good quality, FreeSurfer has some requirements for the input data:</p>
 <ul><p>The processing procedures for the creation of cortical models require good quality T1 weighted MRI data, such as a Siemens MPRAGE or GE SPGR sequence with approximately 1mm<sup>3</sup> resolution (although a variety of quality data sets can be processed with additional manual intervention). Thickness should not exceed 1.5mm. The best FreeSurfer processing results come from scans having excellent gray/white matter contrast.</p></ul>
 
-<h4>Recon-all</h4>
+
+
+
+
+
+&nbsp;
+<h3>Recon-all</h3>
 <p>FreeSurfer provides a powerful function called recon-all to automatically process the raw MRI volume data and also reconstruct the cortical surfaces from that.  </p>
 <p>The processing stages in recon-all are listed below:</p>
 <ul>
@@ -82,11 +88,21 @@ I also listed some output files that I used often in my work:
 <li>Inflated surfaces: surf/?h.inflated</li>
 <li>Annotation file for visualizing parcellation: label/?h.aparc.a2009s.annot, label/?h.aparc.annot</li>
 </ul>
+&nbsp;
 
 
+<h3>Troubleshooting</h3>
+<p>If your MRI volume is of good quality, such as strong contrast between the tissue types,  no movement and high resolution, then <samp>recon-all</samp>will likely run without errors. If not, it will cause failures.</p>
+
+<p>There are two types of failure modes, hard failure and soft failure. Hard failure is the situation that <samp>recon-all</samp> are not able to finish the whole processing procedure and exit permaturely. Soft failure means that <samp>recon-all</samp> are able to finish the reconstruction procedure while the results are not satisfying and need manually modification.</p>
+
+<h4>Hard Failure</h4>
+There are 
 
 
-
+&nbsp;
+&nbsp;
+<h3>Step Wise Directives</h3>
 <h4>Motion correction</h4>
 <p>Correct for small motions between multiple source volumes and then average them together by using <a href="https://surfer.nmr.mgh.harvard.edu/fswiki/mri_robust_template">mri_robust_template:</a></p>
 <code>
