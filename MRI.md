@@ -136,11 +136,11 @@ If your <samp>recon-all</samp> command finished without any error, you still nee
 <li>white matter and white surface outputs: <samp>wm.mgz</samp> and <samp>?h.white</samp> in case any white matter segmentation error and white surface error.</li>
 <li>pial surface output:<samp>?h.pial</samp> in case any pial surface error.</li>
 <li>surface outputs: <samp>?h.white</samp> and <samp>?h.pial</samp> in case any topological defects.</li>
+</ul>
 
 
 
-
-
+&nbsp;
 <p><b><i>Skull stripping error</i></b>: </p>
 <ul>
 <p>If too much parts removed from your skull stripped output , such as something missing from the cortex or the cerebellum, you can either clone in the missing pieces manually or adjust the parameters from the <samp>mri_watershed</samp> as bellow to do it automatcally. </p>
@@ -191,7 +191,7 @@ recon-all -autorecon-pial -subjid subjid
 <ul>
 <p>Topological defect denotes the situation that there are holes or handles appearing in the surface. These topology errors are actually due to white matter segmentation errors. For example, the white matter is labeled as non-white matter or non-white matter is labeled as white matter. Edit the white matter volume <samp>wm.mgz</samp> will fix this problem.</p>
 </ul>
-</ul>
+
 
 
 
