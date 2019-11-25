@@ -85,7 +85,7 @@ I also listed some output files that I used often in my work:
 <li>Annotation file for visualizing parcellation: label/?h.aparc.a2009s.annot, label/?h.aparc.annot</li>
 </ul>
 &nbsp;
-
+&nbsp;
 
 
 
@@ -140,7 +140,6 @@ If your <samp>recon-all</samp> command finished without any error, you still nee
 
 
 
-&nbsp;
 <p><b><i>Skull stripping error</i></b>: </p>
 <ul>
 <p>If too much parts removed from your skull stripped output , such as something missing from the cortex or the cerebellum, you can either clone in the missing pieces manually or adjust the parameters from the <samp>mri_watershed</samp> as bellow to do it automatcally. </p>
