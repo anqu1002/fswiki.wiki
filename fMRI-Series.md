@@ -3,6 +3,12 @@
 
 <p>In FreeSurfer, they provide some functions to sample the intensities of the 4D fMRI series onto the surface. Before doing this, you need to generate a surface from its corresponding MRI following the steps in the page <a href="https://github.com/anqu1002/fswiki/wiki/MRI">MRI</a></p>
 <p>First of all, register your fMRI series with its anatomical data which is used to generate the surface you want to sample to. This can be done by using <a href="https://surfer.nmr.mgh.harvard.edu/fswiki/bbregister">bbregister</a>. It is a function to perform within-subject, cross-model registration using a boundary based cost function.</p>
+<code>
+bbregister --mov 4DfMRI.vol --s subjid --reg register.dat
+</code>
+
+
+
 <p>The registration result can be checked by using: </p>
 <code>
 tkregisterfv --mov 4DfMRI.vol --reg register.dat --surf
