@@ -11,7 +11,7 @@ bbregister --mov 4DfMRI.vol --s subjid --reg register.dat
 
 <p>The registration result can be checked by using: </p>
 <code>
-tkregisterfv --mov 4DfMRI.vol --reg register.dat --surf
+tkregisterfv --mov 4DfMRI.vol --reg register.dat --surfs
 </code>
 <p>Secondly, map the intensities of the fMRI series to each vertex of the surface by using <a href="https://surfer.nmr.mgh.harvard.edu/fswiki/mri_vol2surf">mri_vol2surf</a>. Please specify your output here as .mgz format, which is a 4D volume file format. It has Nv/R colums, 1 row, R slices, and Nf frames, where Nv is the number of verticies in the output surface, and Nf is the number of frames in the input volume.</p>
 <code>
